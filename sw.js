@@ -1,5 +1,5 @@
-const BUILD_ID='f9f47428320c',ROOT=self.registration.scope,PREFIX='gruselhaus:'+new URL(ROOT).pathname+':',CACHE=PREFIX+BUILD_ID;
-const at=p=>new URL(p,ROOT).href,CORE=["assets/index-CIsVXpm6.js","assets/index-Dr5OhXSB.css","assets/logo.svg","branding.json","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest","version.json","./"].map(at),ADULT=['assets/adult/yard.webp','assets/adult/corn.webp','assets/adult/clinic.webp','assets/adult/webs.webp'].map(at);
+const BUILD_ID='c16a7be1f283',ROOT=self.registration.scope,PREFIX='gruselhaus:'+new URL(ROOT).pathname+':',CACHE=PREFIX+BUILD_ID;
+const at=p=>new URL(p,ROOT).href,CORE=["assets/house-front.webp","assets/index-pFp9a50A.js","assets/index-yIHgMmJr.css","assets/logo.svg","branding.json","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest","version.json","./"].map(at),ADULT=['assets/adult/yard.webp','assets/adult/corn.webp','assets/adult/clinic.webp','assets/adult/webs.webp'].map(at);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE))));
 self.addEventListener('activate',e=>e.waitUntil(Promise.all([caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))),self.clients.claim()])));
 self.addEventListener('message',e=>{if(e.data?.type==='INSTALL_UPDATE')self.skipWaiting();if(e.data?.type==='CACHE_ADULT')e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ADULT)).then(()=>e.source?.postMessage({type:'MODE_CACHED'})).catch(()=>{}));});

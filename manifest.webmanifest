@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Gruselhaus Albersdorf",
+  "short_name": "Gruselhaus",
+  "lang": "de",
+  "description": "Das begehbare Halloween-Labyrinth aus Albersdorf.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#102425",
+  "theme_color": "#102425",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

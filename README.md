@@ -2,12 +2,13 @@
 
 **[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
 
-Version 1.7.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.7.1 · First Person · Handy, Tablet und PC · GitHub Pages
 
 - Neue **3D-Startseite nach den eigenen Hausfotos**: weiße Backsteinfassade, verwittertes Ziegeldach, Fenster, versponnener Eingang, Bank, Kürbisse und Garage rechts. Eine Nonne und ein Clown laufen auf getrennten Wegen vor dem Haus. Bei reduzierter Bewegung bleiben sie stehen.
 - Bildfüllende 3D-Szene im Hoch- und Querformat ohne schwarze Bildbalken. Die Kamera berücksichtigt Dach, Garage und Laufwege; kurze Querformat-Bildschirme zeigen die Auswahl seitlich. Ohne WebGL bleibt das vorhandene Originalfoto als bildfüllende Ersatzansicht sichtbar.
 - Die Startseite ist dunkler mit indirekten Lichtakzenten, bleibt aber heller als das Labyrinth. Gelegentliche Wetterblitze und Donner schaffen Gewitterstimmung. Ton muss bewusst eingeschaltet werden; reduzierte Bewegung schaltet Menü-Blitze und Donner aus. Im Menü gibt es weder Horror-Gesicht noch Schrei. Beim Spielstart wird die gesamte Startszene entfernt.
 - Indirekte Schimmerlichter heben Wege, Wände, Möbel und Figuren hervor. Die globale Grundbeleuchtung bleibt unverändert. Detailliertere Hexenküche mit Wandregalen, 24 Flaschen, Büchern, Kräutern, Decken-Kesseln und Kerzenleuchter.
+- **Korrigierte Gangblitze:** Alle zwei Sekunden beleuchtet ein kurzer weißer Blitz die sichtbaren Wände, den Boden und die Decke des gesamten Kurvengangs. Die volle Helligkeit wird kurz gehalten; Nebel wird während des Blitzes reduziert. Danach ist der Gang wieder dunkel. Die Sichtbarkeit wird an fünf Gangpositionen anhand echter gerenderter Bilder geprüft.
 - Kleine Leuchten am Ausgang der Hexenküche und entlang des ersten Kurvengangs machen den Übergang auffindbar. Die globale Innenraum-Helligkeit bleibt unverändert.
 - Die Spinnenhöhle besitzt unregelmäßige, feuchte und rissige Wände, versetzte Wand- und Deckennetze, 34 Wandspinnen, vier Deckenspinnen, sechs Kokons, 28 Eiersäcke, alte Möbel und vier kleine indirekte Lampen. In der Kinder-Edition bleibt alles still.
 - Garage rechts, eigener Spinnenraum und insgesamt zwölf Themenräume. Feste Möbel und Requisiten müssen tatsächlich umlaufen werden.

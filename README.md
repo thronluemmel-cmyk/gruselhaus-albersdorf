@@ -2,8 +2,12 @@
 
 **[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
 
-Version 1.7.1 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.8.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
+- **Flüssigerer Rundgang:** Grafikprogramme, Raumtexturen und Schreckgeräusche werden vor dem Loslaufen vorbereitet. Feste Lichtplätze vermeiden zusätzliche Grafikberechnungen beim Raumwechsel. Pausen und Menüs behalten ein ruhendes Bild.
+- **Frühere Schreckmomente:** Der freie Nahbereich beginnt bei 1,45 Metern. Figuren springen schneller heran; drei eigene Schrei- und Brüllvarianten sorgen für Abwechslung.
+- **Farbiges Themenlicht:** In den Erwachsenen-Räumen flackern lokale Lampen in passenden Farben. Reduzierte Bewegung schaltet dieses Stroboskop aus. Kinder behalten ruhiges Licht.
+- **Zickzack vor dem Eingang:** Eine sichtbare Warteschlange mit echten Absperrungen führt in beiden Editionen zur rechten Garage.
 - Neue **3D-Startseite nach den eigenen Hausfotos**: weiße Backsteinfassade, verwittertes Ziegeldach, Fenster, versponnener Eingang, Bank, Kürbisse und Garage rechts. Eine Nonne und ein Clown laufen auf getrennten Wegen vor dem Haus. Bei reduzierter Bewegung bleiben sie stehen.
 - Bildfüllende 3D-Szene im Hoch- und Querformat ohne schwarze Bildbalken. Die Kamera berücksichtigt Dach, Garage und Laufwege; kurze Querformat-Bildschirme zeigen die Auswahl seitlich. Ohne WebGL bleibt das vorhandene Originalfoto als bildfüllende Ersatzansicht sichtbar.
 - Die Startseite ist dunkler mit indirekten Lichtakzenten, bleibt aber heller als das Labyrinth. Gelegentliche Wetterblitze und Donner schaffen Gewitterstimmung. Ton muss bewusst eingeschaltet werden; reduzierte Bewegung schaltet Menü-Blitze und Donner aus. Im Menü gibt es weder Horror-Gesicht noch Schrei. Beim Spielstart wird die gesamte Startszene entfernt.

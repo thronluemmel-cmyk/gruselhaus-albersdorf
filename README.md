@@ -2,16 +2,18 @@
 
 **[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
 
-Version 1.6.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.7.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
 - Neue **3D-Startseite nach den eigenen Hausfotos**: weiße Backsteinfassade, verwittertes Ziegeldach, Fenster, versponnener Eingang, Bank, Kürbisse und Garage rechts. Eine Nonne und ein Clown laufen auf getrennten Wegen vor dem Haus. Bei reduzierter Bewegung bleiben sie stehen.
 - Bildfüllende 3D-Szene im Hoch- und Querformat ohne schwarze Bildbalken. Die Kamera berücksichtigt Dach, Garage und Laufwege; kurze Querformat-Bildschirme zeigen die Auswahl seitlich. Ohne WebGL bleibt das vorhandene Originalfoto als bildfüllende Ersatzansicht sichtbar.
-- Die Startseite hat keine Erschrecker, Schreie oder Blitzfolge. Beim Spielstart wird sie vollständig durch die gewählte Edition ersetzt.
+- Die Startseite ist dunkler mit indirekten Lichtakzenten, bleibt aber heller als das Labyrinth. Gelegentliche Wetterblitze und Donner schaffen Gewitterstimmung. Ton muss bewusst eingeschaltet werden; reduzierte Bewegung schaltet Menü-Blitze und Donner aus. Im Menü gibt es weder Horror-Gesicht noch Schrei. Beim Spielstart wird die gesamte Startszene entfernt.
 - Indirekte Schimmerlichter heben Wege, Wände, Möbel und Figuren hervor. Die globale Grundbeleuchtung bleibt unverändert. Detailliertere Hexenküche mit Wandregalen, 24 Flaschen, Büchern, Kräutern, Decken-Kesseln und Kerzenleuchter.
+- Kleine Leuchten am Ausgang der Hexenküche und entlang des ersten Kurvengangs machen den Übergang auffindbar. Die globale Innenraum-Helligkeit bleibt unverändert.
+- Die Spinnenhöhle besitzt unregelmäßige, feuchte und rissige Wände, versetzte Wand- und Deckennetze, 34 Wandspinnen, vier Deckenspinnen, sechs Kokons, 28 Eiersäcke, alte Möbel und vier kleine indirekte Lampen. In der Kinder-Edition bleibt alles still.
 - Garage rechts, eigener Spinnenraum und insgesamt zwölf Themenräume. Feste Möbel und Requisiten müssen tatsächlich umlaufen werden.
 - **Kinder bleiben ruhig und hell:** keine Schreckereignisse, Schreie, bewegten Kulissen, Blitzfolge oder Horror-Gesichter. Taschenlampe immer an.
 - **Erwachsene bleiben gruselig:** Taschenlampe immer aus, Nahdistanz-Schreckfiguren mit Schrei oder Gebrüll. Die Lampe lässt sich in keinem Modus umschalten.
-- Der lange Kurvengang behält einen schwachen Wegschimmer. Alle zwei Sekunden blitzt es kurz auf; nur beim dritten Blitz erscheint einmal ein Horror-Gesicht direkt im Bild. Spätere Blitze und erneutes Betreten zeigen es nicht noch einmal.
+- Der lange Kurvengang behält einen schwachen Wegschimmer. Alle zwei Sekunden blitzt es kurz auf; nach fünf vollständig sichtbaren Blitzen erscheint einmal für 1,5 Sekunden ein Horror-Gesicht mit gleichzeitigem Donner und Schrei direkt im Bild. Spätere Blitze und erneutes Betreten zeigen es nicht noch einmal.
 - Kinder starten mit einem Tippen; Erwachsene bestätigen „Ja, ich bin 18“. Beide Editionen haben dieselben Räume und Wege. Das offizielle Logo bleibt eingebaut.
 - Die neue Startszene ist ebenfalls offline verfügbar. Updates werden bei Start, Rückkehr, erneuter Internetverbindung und jede Minute geprüft. **Update installieren** aktiviert einen bereitstehenden neuen Stand.
 

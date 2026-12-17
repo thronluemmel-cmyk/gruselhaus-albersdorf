@@ -2,8 +2,9 @@
 
 **[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
 
-Version 1.8.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.8.1 · First Person · Handy, Tablet und PC · GitHub Pages
 
+- **Eigener Hintergrundton:** Die bereitgestellte Aufnahme „OP Zimmer.mp3“ läuft in der Erwachsenen-Edition als kompakter Drei-Minuten-Loop. Bei Schreien, Gebrüll und Donner wird die Hintergrundspur kurz leiser und kehrt danach weich zurück. Pause/Fortsetzen erhält die Position; nach dem Laden läuft sie auch offline. Der Regler **Hintergrund** steuert die Grundlautstärke. Kinder und Startmenü spielen diese Gruselaufnahme nicht ab.
 - **Flüssigerer Rundgang:** Grafikprogramme, Raumtexturen und Schreckgeräusche werden vor dem Loslaufen vorbereitet. Feste Lichtplätze vermeiden zusätzliche Grafikberechnungen beim Raumwechsel. Pausen und Menüs behalten ein ruhendes Bild.
 - **Frühere Schreckmomente:** Der freie Nahbereich beginnt bei 1,45 Metern. Figuren springen schneller heran; drei eigene Schrei- und Brüllvarianten sorgen für Abwechslung.
 - **Farbiges Themenlicht:** In den Erwachsenen-Räumen flackern lokale Lampen in passenden Farben. Reduzierte Bewegung schaltet dieses Stroboskop aus. Kinder behalten ruhiges Licht.

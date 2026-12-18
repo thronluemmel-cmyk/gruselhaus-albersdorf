@@ -2,7 +2,10 @@
 
 **[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
 
-Version 1.14.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.15.0 · First Person · Handy, Tablet und PC · GitHub Pages
+
+- **Wandporträt im Blitzgang.** Ein eigens gestaltetes fotorealistisches Bild erscheint nach fünf Blitzen mit Donner und Schrei.
+- **Eine Sekunde für den Schreck.** Die Laufbewegung pausiert beim Auftauchen eines Erschreckers, der vor der Kamera Abstand hält. Im Hexenraum schwingen Käfige und der Kessel dampft und blubbert.
 
 - **Halloween in der Garage.** An der rechten Garagenwand steht jetzt „Halloween · 31. Oktober · Albersdorf“.
 - **Naschis am Ausgang.** Die Naschi-Ausgabe gibt beim Ankommen eine Tüte mit. Am Beginn des Rundgangs und neben der Ausgabestation gibt es je einen Platz für Flyer.

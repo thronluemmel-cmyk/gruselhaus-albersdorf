@@ -2,7 +2,10 @@
 
 **[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
 
-Version 1.15.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.16.0 · First Person · Handy, Tablet und PC · GitHub Pages
+
+- **Schreckbild im Blitzgang.** Nach dem fünften Blitz erscheint das Porträt kurz direkt auf dem Bildschirm. Donner und Schrei setzen gleichzeitig ein. Danach blitzt der Gang weiter.
+- **Neue Details in der Hexenküche.** Ein Zauberbuch, eine Pendelwaage und eine wirbelnde Kesseloberfläche ergänzen die feineren Holz-, Stein- und Stoffoberflächen.
 
 - **Wandporträt im Blitzgang.** Ein eigens gestaltetes fotorealistisches Bild erscheint nach fünf Blitzen mit Donner und Schrei.
 - **Eine Sekunde für den Schreck.** Die Laufbewegung pausiert beim Auftauchen eines Erschreckers, der vor der Kamera Abstand hält. Im Hexenraum schwingen Käfige und der Kessel dampft und blubbert.

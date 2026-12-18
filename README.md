@@ -2,16 +2,18 @@
 
 **[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
 
-Version 1.16.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.17.0 · First Person · Handy, Tablet und PC · GitHub Pages
+
+- **Halloween-Countdown.** Der Aufsteller an der Warteschlange zählt nach Albersdorfer Ortszeit zum nächsten 31. Oktober. Am Feiertag steht dort „Heute ist Halloween“.
+- **Farbige Gartenlichter.** Sechs kleine Leuchten lassen das Pflaster violett, petrolfarben und bernsteinfarben schimmern.
+- **Halloween-Schrift in der Garage.** Rechts an der Wand steht „Halloween · 31. Oktober · Albersdorf · ab 15 Uhr“ in realistischer Blutschrift für Erwachsene und in orangefarbener Farbe für Kinder.
 
 - **Schreckbild im Blitzgang.** Nach dem fünften Blitz erscheint das Porträt kurz direkt auf dem Bildschirm. Donner und Schrei setzen gleichzeitig ein. Danach blitzt der Gang weiter.
 - **Neue Details in der Hexenküche.** Ein Zauberbuch, eine Pendelwaage und eine wirbelnde Kesseloberfläche ergänzen die feineren Holz-, Stein- und Stoffoberflächen.
 
-- **Wandporträt im Blitzgang.** Ein eigens gestaltetes fotorealistisches Bild erscheint nach fünf Blitzen mit Donner und Schrei.
 - **Eine Sekunde für den Schreck.** Die Laufbewegung pausiert beim Auftauchen eines Erschreckers, der vor der Kamera Abstand hält. Im Hexenraum schwingen Käfige und der Kessel dampft und blubbert.
 
-- **Halloween in der Garage.** An der rechten Garagenwand steht jetzt „Halloween · 31. Oktober · Albersdorf“.
-- **Naschis am Ausgang.** Die Naschi-Ausgabe gibt beim Ankommen eine Tüte mit. Am Beginn des Rundgangs und neben der Ausgabestation gibt es je einen Platz für Flyer.
+- **Naschis am Ausgang.** Die Naschi-Ausgabe gibt beim Ankommen eine Tüte mit. Neben der Ausgabestation gibt es Platz für einen Flyer.
 
 - **Sechs wechselnde 3D-Erschrecker.** Die animierten Kostümfiguren erscheinen im Erwachsenen-Rundgang. Jede wechselt bei einem neuen Start den Raum.
 

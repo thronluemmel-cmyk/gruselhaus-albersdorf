@@ -2,7 +2,12 @@
 
 **[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
 
-Version 1.10.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.11.0 · First Person · Handy, Tablet und PC · GitHub Pages
+
+- **Start direkt vor der Garage:** Beide Editionen beginnen rund 13 Meter vor dem Tor am Zugang zur Warteschlange.
+- **Stabilerer Garagenfilm:** Der Film wird möglichst vollständig vorgeladen und setzt nach einem Stillstand an der letzten Position fort.
+- **Pennywise auf dem Vorplatz:** Selbst modelliertes Kostüm mit orangefarbenem Haar, weißem Gesicht und Rüschenkragen nach der Filmvorlage von 2017.
+- **Mehr Horror und Hexendetails:** Sechzehn verschiedene Schreckstimmen, Kopfbewegungen bei den Hexen und eine kletternde schwarze Katze. Zauberkarten, eine Destille und Deckenanhänger ergänzen die Kulisse. Die Kinder-Edition zeigt die Figuren und die Katze statisch.
 
 - **Aftermovie auf dem alten Fernseher:** Der vollständige Film aus „Aftermovie2026“ startet nur in der Erwachsenen-Garage, mit Ton und ohne Vollbildübernahme. Ein Schritt aus der Garage, Pause oder Verlassen stoppt ihn sofort. Kinder sehen ein ruhiges Standbild und laden den Film nicht. Nach dem Laden funktioniert die Wiedergabe auch offline.
 - **Dasselbe Haus im Menü und im Spiel:** Ein gemeinsames 3D-Modell zeigt Haus, Garage, Fernseher, Spinnweben und Vorplatz. Der erste Blick enthält die vollständige Fassade im Hoch- und Querformat. Nonne und Clown laufen bei Erwachsenen; bei Kindern stehen beide still. Indirekte Akzente beleuchten Fassade, Netze, Figuren und Wege.

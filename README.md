@@ -2,7 +2,10 @@
 
 **[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
 
-Version 1.13.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.14.0 · First Person · Handy, Tablet und PC · GitHub Pages
+
+- **Halloween in der Garage.** An der rechten Garagenwand steht jetzt „Halloween · 31. Oktober · Albersdorf“.
+- **Naschis am Ausgang.** Die Naschi-Ausgabe gibt beim Ankommen eine Tüte mit. Am Beginn des Rundgangs und neben der Ausgabestation gibt es je einen Platz für Flyer.
 
 - **Sechs wechselnde 3D-Erschrecker.** Die animierten Kostümfiguren erscheinen im Erwachsenen-Rundgang. Jede wechselt bei einem neuen Start den Raum.
 

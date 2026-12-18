@@ -2,9 +2,12 @@
 
 **[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
 
-Version 1.9.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.10.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
-- **Freie Eingänge und ein fester Möbelweg:** Türbereiche bleiben frei von Kisten und störenden Blöcken. Alle zwölf Räume führen zwischen thematisch passenden Regalen, Tischen, Schränken und Bänken auf einem einzigen Weg direkt am Schreckpunkt vorbei. Schwache Schimmerlichter folgen den Kurven. Beide Editionen teilen die Einrichtung; Kinder behalten Dauerlicht und keine Schreckmomente.
+- **Aftermovie auf dem alten Fernseher:** Der vollständige Film aus „Aftermovie2026“ startet nur in der Erwachsenen-Garage, mit Ton und ohne Vollbildübernahme. Ein Schritt aus der Garage, Pause oder Verlassen stoppt ihn sofort. Kinder sehen ein ruhiges Standbild und laden den Film nicht. Nach dem Laden funktioniert die Wiedergabe auch offline.
+- **Dasselbe Haus im Menü und im Spiel:** Ein gemeinsames 3D-Modell zeigt Haus, Garage, Fernseher, Spinnweben und Vorplatz. Der erste Blick enthält die vollständige Fassade im Hoch- und Querformat. Nonne und Clown laufen bei Erwachsenen; bei Kindern stehen beide still. Indirekte Akzente beleuchten Fassade, Netze, Figuren und Wege.
+- **Abwechslungsreiche Themenrequisiten:** Niedrige Hexenkessel, Alchemietische, Kokons, Spielzeugtruhen, Schaukelpferde, Sofas, Radios, Liegen, Instrumentenwagen, Rohre, Zirkusrequisiten und Grabmöbel ersetzen die wiederholten Schrankwände. Die zentrale Szene bleibt sichtbar.
+- **Freie Eingänge und ein fester Möbelweg:** Türbereiche bleiben frei von Kisten und störenden Blöcken. Alle zwölf Räume führen zwischen thematisch passenden Kesseln, Liegen, Truhen, Bänken und weiteren Requisiten auf einem einzigen Weg direkt am Schreckpunkt vorbei. Schwache Schimmerlichter folgen den Kurven. Beide Editionen teilen die Einrichtung; Kinder behalten Dauerlicht und keine Schreckmomente.
 - **Eigener Hintergrundton:** Die bereitgestellte Aufnahme „OP Zimmer.mp3“ läuft in der Erwachsenen-Edition als kompakter Drei-Minuten-Loop. Bei Schreien, Gebrüll und Donner wird die Hintergrundspur kurz leiser und kehrt danach weich zurück. Pause/Fortsetzen erhält die Position; nach dem Laden läuft sie auch offline. Der Regler **Hintergrund** steuert die Grundlautstärke. Kinder und Startmenü spielen diese Gruselaufnahme nicht ab.
 - **Flüssigerer Rundgang:** Grafikprogramme, Raumtexturen und Schreckgeräusche werden vor dem Loslaufen vorbereitet. Feste Lichtplätze vermeiden zusätzliche Grafikberechnungen beim Raumwechsel. Pausen und Menüs behalten ein ruhendes Bild.
 - **Frühere Schreckmomente:** Der freie Nahbereich beginnt bei 1,45 Metern. Figuren springen schneller heran; drei eigene Schrei- und Brüllvarianten sorgen für Abwechslung.
@@ -26,4 +29,4 @@ Version 1.9.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
 Handy/Tablet: links per Joystick laufen und drehen, rechts wischen zum Umsehen. PC: WASD, Pfeile und Maus. Pause und Verlassen bleiben erreichbar.
 
-Das Hausmodell und der Grundriss sind eine eigene Interpretation der bereitgestellten Fotos, kein 3D-Scan. Neue Modelle, Lichtflächen, Dekoration und Audio entstehen aus eigenem Programmcode. Die freigegebenen Veranstaltungsmotive laden ausschließlich in der Erwachsenen-Edition. Eigene Darsteller und Quizinhalte folgen später.
+Das Hausmodell und der Grundriss sind eine eigene Interpretation der bereitgestellten Fotos, kein 3D-Scan. Modelle, Lichtflächen, Dekoration und synthetische Effekte entstehen aus eigenem Programmcode. Die bereitgestellten Audio- und Videoaufnahmen gehören ausschließlich zur Erwachsenen-Edition. Die freigegebenen Veranstaltungsmotive laden ausschließlich in der Erwachsenen-Edition. Eigene Darsteller und Quizinhalte folgen später.

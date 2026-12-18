@@ -2,7 +2,9 @@
 
 **[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
 
-Version 1.12.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.13.0 · First Person · Handy, Tablet und PC · GitHub Pages
+
+- **Sechs wechselnde 3D-Erschrecker.** Die animierten Kostümfiguren erscheinen im Erwachsenen-Rundgang. Jede wechselt bei einem neuen Start den Raum.
 
 - **Zwölf eigene Laufwege:** Schmale Abbiegungen, Möbelnischen, der Mittelgang der Kirche und die versetzten Reihen des Maisfelds geben den Räumen unterschiedliche Grundrisse.
 - **Frühere Erschrecker:** Die Erwachsenen-Szenen lösen auf dem Anlauf ungefähr eine halbe Sekunde früher aus.

@@ -2,7 +2,11 @@
 
 **[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
 
-Version 1.11.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.12.0 · First Person · Handy, Tablet und PC · GitHub Pages
+
+- **Zwölf eigene Laufwege:** Schmale Abbiegungen, Möbelnischen, der Mittelgang der Kirche und die versetzten Reihen des Maisfelds geben den Räumen unterschiedliche Grundrisse.
+- **Frühere Erschrecker:** Die Erwachsenen-Szenen lösen auf dem Anlauf ungefähr eine halbe Sekunde früher aus.
+- **Vorplatz nach neuem Frontfoto:** Heller Bogenpavillon, Kürbistisch, versponnene Gitter und Webenbögen gehören zum begehbaren Hof und zur Startansicht.
 
 - **Start direkt vor der Garage:** Beide Editionen beginnen rund 13 Meter vor dem Tor am Zugang zur Warteschlange.
 - **Stabilerer Garagenfilm:** Der Film wird möglichst vollständig vorgeladen und setzt nach einem Stillstand an der letzten Position fort.

@@ -1,9 +1,11 @@
 # Gruselhaus Albersdorf · Das Spiel
 
-**[Spiel starten](https://thronluemmel-cmyk.github.io/gruselhaus-albersdorf/)**
+**[Spiel starten](https://gruselhaus-albersdorf.de/spiel.html)**
 
-Version 1.17.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.18.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
+- **Das Haus bei Nacht.** Lichterketten und Laternen spiegeln sich im Pflaster. Die Dachziegel tragen Details vom echten Hausfoto. Nonne und Clown ziehen im Mondlicht ihre Runden.
+- **Vom Garagentor zur Hexenküche.** Hinter der Garage leuchten Weglaternen. Im Schein der Kerzen sieht man alte Balken, gemauerten Stein und die Glut unter dem Kessel. Alle zwölf Räume haben neue Oberflächen und weiche Bodenschatten.
 - **Halloween-Countdown.** Der Aufsteller an der Warteschlange zählt nach Albersdorfer Ortszeit zum nächsten 31. Oktober. Am Feiertag steht dort „Heute ist Halloween“.
 - **Farbige Gartenlichter.** Sechs kleine Leuchten lassen das Pflaster violett, petrolfarben und bernsteinfarben schimmern.
 - **Halloween-Schrift in der Garage.** Rechts an der Wand steht „Halloween · 31. Oktober · Albersdorf · ab 15 Uhr“ in realistischer Blutschrift für Erwachsene und in orangefarbener Farbe für Kinder.
@@ -51,4 +53,4 @@ Version 1.17.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
 Handy/Tablet: links per Joystick laufen und drehen, rechts wischen zum Umsehen. PC: WASD, Pfeile und Maus. Pause und Verlassen bleiben erreichbar.
 
-Das Hausmodell und der Grundriss sind eine eigene Interpretation der bereitgestellten Fotos, kein 3D-Scan. Modelle, Lichtflächen, Dekoration und synthetische Effekte entstehen aus eigenem Programmcode. Die bereitgestellten Audio- und Videoaufnahmen gehören ausschließlich zur Erwachsenen-Edition. Die freigegebenen Veranstaltungsmotive laden ausschließlich in der Erwachsenen-Edition. Eigene Darsteller und Quizinhalte folgen später.
+Das Hausmodell und der Grundriss sind eine eigene Interpretation der bereitgestellten Fotos, kein 3D-Scan. Für Materialien und Himmel verwendet das Spiel lokal gespeicherte Aufnahmen von [Poly Haven](https://polyhaven.com/license) und das freigegebene Hausfoto. Die bereitgestellten Audio- und Videoaufnahmen gehören ausschließlich zur Erwachsenen-Edition. Die freigegebenen Veranstaltungsmotive laden ausschließlich in der Erwachsenen-Edition. Eigene Darsteller und Quizinhalte folgen später.

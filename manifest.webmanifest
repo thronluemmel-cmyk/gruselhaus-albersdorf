@@ -4,7 +4,7 @@
   "short_name": "Gruselhaus",
   "lang": "de",
   "description": "Das begehbare Halloween-Labyrinth aus Albersdorf.",
-  "start_url": "./",
+  "start_url": "./spiel.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "landscape",

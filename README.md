@@ -2,8 +2,10 @@
 
 **[Spiel starten](https://gruselhaus-albersdorf.de/spiel.html)**
 
-Version 1.18.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.19.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
+- **Hexenküche bei Mondlicht.** Blaues Licht fällt durch vier Bogenfenster auf die Steinwände. Kerzen beleuchten die Flaschen, Truhen und den genieteten Kessel. Im Erwachsenenmodus steigen Blasen und Dampf aus dem grünen Strudel auf. In der Kinder-Edition ruht der Trank.
+- **Raumauswahl zum Testen.** Nach „Erwachsene“ → „Ja, ich bin 18“ kannst du vorübergehend „Normal starten“ oder direkt einen der zwölf Räume betreten. Mit „Pause“ → „Neu starten“ wiederholst du den gewählten Einstieg. „Verlassen“ bringt dich zurück zur Auswahl. Kinder starten wie gewohnt mit einem Tippen vor dem Haus.
 - **Das Haus bei Nacht.** Lichterketten und Laternen spiegeln sich im Pflaster. Die Dachziegel tragen Details vom echten Hausfoto. Nonne und Clown ziehen im Mondlicht ihre Runden.
 - **Vom Garagentor zur Hexenküche.** Hinter der Garage leuchten Weglaternen. Im Schein der Kerzen sieht man alte Balken, gemauerten Stein und die Glut unter dem Kessel. Alle zwölf Räume haben neue Oberflächen und weiche Bodenschatten.
 - **Halloween-Countdown.** Der Aufsteller an der Warteschlange zählt nach Albersdorfer Ortszeit zum nächsten 31. Oktober. Am Feiertag steht dort „Heute ist Halloween“.
@@ -48,7 +50,7 @@ Version 1.18.0 · First Person · Handy, Tablet und PC · GitHub Pages
 - **Kinder bleiben ruhig und hell:** keine Schreckereignisse, Schreie, bewegten Kulissen, Blitzfolge oder Horror-Gesichter. Taschenlampe immer an.
 - **Erwachsene bleiben gruselig:** Taschenlampe immer aus, Nahdistanz-Schreckfiguren mit Schrei oder Gebrüll. Die Lampe lässt sich in keinem Modus umschalten.
 - Der lange Kurvengang behält einen schwachen Wegschimmer. Alle zwei Sekunden blitzt es kurz auf; nach fünf vollständig sichtbaren Blitzen erscheint einmal für 1,5 Sekunden ein Horror-Gesicht mit gleichzeitigem Donner und Schrei direkt im Bild. Spätere Blitze und erneutes Betreten zeigen es nicht noch einmal.
-- Kinder starten mit einem Tippen; Erwachsene bestätigen „Ja, ich bin 18“. Beide Editionen haben dieselben Räume und Wege. Das offizielle Logo bleibt eingebaut.
+- Beide Editionen haben dieselben Räume und Wege. Das offizielle Logo bleibt eingebaut.
 - Die neue Startszene ist ebenfalls offline verfügbar. Updates werden bei Start, Rückkehr, erneuter Internetverbindung und jede Minute geprüft. **Update installieren** aktiviert einen bereitstehenden neuen Stand.
 
 Handy/Tablet: links per Joystick laufen und drehen, rechts wischen zum Umsehen. PC: WASD, Pfeile und Maus. Pause und Verlassen bleiben erreichbar.

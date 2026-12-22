@@ -2,10 +2,13 @@
 
 **[Spiel starten](https://gruselhaus-albersdorf.de/spiel.html)**
 
-Version 1.19.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.20.0 · First Person · Handy, Tablet und PC · GitHub Pages
+
+- **Gang und Spinnenhöhle.** Laternenlicht, Steinpflaster und Spinnennetze führen zum beleuchteten Nest. Zwischen Wurzeln und Möbeln hängen neue Kokons. Am vergitterten Durchlass sitzt eine große Spinne.
+- **Aftermovie an der Candybar.** In der Erwachsenen-Edition läuft der vollständige Film mit Ton auf der Leinwand am Ausgang. „Film ansehen“ vergrößert den Bildausschnitt. Die Naschitüte lässt sich während des Films einsammeln. Der Fernseher in der Garage zeigt ein Standbild.
 
 - **Hexenküche bei Mondlicht.** Blaues Licht fällt durch vier Bogenfenster auf die Steinwände. Kerzen beleuchten die Flaschen, Truhen und den genieteten Kessel. Im Erwachsenenmodus steigen Blasen und Dampf aus dem grünen Strudel auf. In der Kinder-Edition ruht der Trank.
-- **Raumauswahl zum Testen.** Nach „Erwachsene“ → „Ja, ich bin 18“ kannst du vorübergehend „Normal starten“ oder direkt einen der zwölf Räume betreten. Mit „Pause“ → „Neu starten“ wiederholst du den gewählten Einstieg. „Verlassen“ bringt dich zurück zur Auswahl. Kinder starten wie gewohnt mit einem Tippen vor dem Haus.
+- **Raumauswahl zum Testen.** Nach „Erwachsene“ → „Ja, ich bin 18“ kannst du vorübergehend „Normal starten“ oder direkt einen der zwölf Räume betreten. Unter der Raumliste sind auch der Gang zur Spinnenhöhle und die Candybar direkt erreichbar. Mit „Pause“ → „Neu starten“ wiederholst du den gewählten Einstieg. „Verlassen“ bringt dich zurück zur Auswahl. Kinder starten wie gewohnt mit einem Tippen vor dem Haus.
 - **Das Haus bei Nacht.** Lichterketten und Laternen spiegeln sich im Pflaster. Die Dachziegel tragen Details vom echten Hausfoto. Nonne und Clown ziehen im Mondlicht ihre Runden.
 - **Vom Garagentor zur Hexenküche.** Hinter der Garage leuchten Weglaternen. Im Schein der Kerzen sieht man alte Balken, gemauerten Stein und die Glut unter dem Kessel. Alle zwölf Räume haben neue Oberflächen und weiche Bodenschatten.
 - **Halloween-Countdown.** Der Aufsteller an der Warteschlange zählt nach Albersdorfer Ortszeit zum nächsten 31. Oktober. Am Feiertag steht dort „Heute ist Halloween“.
@@ -26,11 +29,9 @@ Version 1.19.0 · First Person · Handy, Tablet und PC · GitHub Pages
 - **Vorplatz nach neuem Frontfoto:** Heller Bogenpavillon, Kürbistisch, versponnene Gitter und Webenbögen gehören zum begehbaren Hof und zur Startansicht.
 
 - **Start direkt vor der Garage:** Beide Editionen beginnen rund 13 Meter vor dem Tor am Zugang zur Warteschlange.
-- **Stabilerer Garagenfilm:** Der Film wird möglichst vollständig vorgeladen und setzt nach einem Stillstand an der letzten Position fort.
 - **Pennywise auf dem Vorplatz:** Selbst modelliertes Kostüm mit orangefarbenem Haar, weißem Gesicht und Rüschenkragen nach der Filmvorlage von 2017.
 - **Mehr Horror und Hexendetails:** Sechzehn verschiedene Schreckstimmen, Kopfbewegungen bei den Hexen und eine kletternde schwarze Katze. Zauberkarten, eine Destille und Deckenanhänger ergänzen die Kulisse. Die Kinder-Edition zeigt die Figuren und die Katze statisch.
 
-- **Aftermovie auf dem alten Fernseher:** Der vollständige Film aus „Aftermovie2026“ startet nur in der Erwachsenen-Garage, mit Ton und ohne Vollbildübernahme. Ein Schritt aus der Garage, Pause oder Verlassen stoppt ihn sofort. Kinder sehen ein ruhiges Standbild und laden den Film nicht. Nach dem Laden funktioniert die Wiedergabe auch offline.
 - **Dasselbe Haus im Menü und im Spiel:** Ein gemeinsames 3D-Modell zeigt Haus, Garage, Fernseher, Spinnweben und Vorplatz. Der erste Blick enthält die vollständige Fassade im Hoch- und Querformat. Nonne und Clown laufen bei Erwachsenen; bei Kindern stehen beide still. Indirekte Akzente beleuchten Fassade, Netze, Figuren und Wege.
 - **Abwechslungsreiche Themenrequisiten:** Niedrige Hexenkessel, Alchemietische, Kokons, Spielzeugtruhen, Schaukelpferde, Sofas, Radios, Liegen, Instrumentenwagen, Rohre, Zirkusrequisiten und Grabmöbel ersetzen die wiederholten Schrankwände. Die zentrale Szene bleibt sichtbar.
 - **Freie Eingänge und ein fester Möbelweg:** Türbereiche bleiben frei von Kisten und störenden Blöcken. Alle zwölf Räume führen zwischen thematisch passenden Kesseln, Liegen, Truhen, Bänken und weiteren Requisiten auf einem einzigen Weg direkt am Schreckpunkt vorbei. Schwache Schimmerlichter folgen den Kurven. Beide Editionen teilen die Einrichtung; Kinder behalten Dauerlicht und keine Schreckmomente.

@@ -2,10 +2,13 @@
 
 **[Spiel starten](https://gruselhaus-albersdorf.de/spiel.html)**
 
-Version 1.20.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.21.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
+- In der Garage läuft die **Pre-Show 2026** für Erwachsene. „Pre-Show ansehen“ vergrößert das Bild, „Zurück zur Garage“ bringt dich wieder an deinen Platz. Kinder sehen in der Garage und an der Candybar ein ruhiges Standbild.
+- **Das Kinderzimmer** ist der dritte Raum. Hinter dem beleuchteten Puppenhaus sitzt ein Stoffhase im Schaukelstuhl. Über dem Spieltisch hängt ein Sternenmobile. In der Kinder-Edition bleibt die Einrichtung unbewegt.
+- Beide Editionen folgen dem **Rundgang 2026** durch Hexenküche, Spinnenhöhle, Kinderzimmer, Kuscheltier-Keller, Zirkus, Wohnzimmer, Badezimmer, Arztzimmer, kontaminierten Bereich, Maisfeld, Kirche und Friedhof.
 - **Gang und Spinnenhöhle.** Laternenlicht, Steinpflaster und Spinnennetze führen zum beleuchteten Nest. Zwischen Wurzeln und Möbeln hängen neue Kokons. Am vergitterten Durchlass sitzt eine große Spinne.
-- **Aftermovie an der Candybar.** In der Erwachsenen-Edition läuft der vollständige Film mit Ton auf der Leinwand am Ausgang. „Film ansehen“ vergrößert den Bildausschnitt. Die Naschitüte lässt sich während des Films einsammeln. Der Fernseher in der Garage zeigt ein Standbild.
+- **Aftermovie an der Candybar.** In der Erwachsenen-Edition läuft der vollständige Film mit Ton auf der Leinwand am Ausgang. „Film ansehen“ vergrößert den Bildausschnitt. Die Naschitüte lässt sich während des Films einsammeln.
 
 - **Hexenküche bei Mondlicht.** Blaues Licht fällt durch vier Bogenfenster auf die Steinwände. Kerzen beleuchten die Flaschen, Truhen und den genieteten Kessel. Im Erwachsenenmodus steigen Blasen und Dampf aus dem grünen Strudel auf. In der Kinder-Edition ruht der Trank.
 - **Raumauswahl zum Testen.** Nach „Erwachsene“ → „Ja, ich bin 18“ kannst du vorübergehend „Normal starten“ oder direkt einen der zwölf Räume betreten. Unter der Raumliste sind auch der Gang zur Spinnenhöhle und die Candybar direkt erreichbar. Mit „Pause“ → „Neu starten“ wiederholst du den gewählten Einstieg. „Verlassen“ bringt dich zurück zur Auswahl. Kinder starten wie gewohnt mit einem Tippen vor dem Haus.
@@ -54,6 +57,6 @@ Version 1.20.0 · First Person · Handy, Tablet und PC · GitHub Pages
 - Beide Editionen haben dieselben Räume und Wege. Das offizielle Logo bleibt eingebaut.
 - Die neue Startszene ist ebenfalls offline verfügbar. Updates werden bei Start, Rückkehr, erneuter Internetverbindung und jede Minute geprüft. **Update installieren** aktiviert einen bereitstehenden neuen Stand.
 
-Handy/Tablet: links per Joystick laufen und drehen, rechts wischen zum Umsehen. PC: WASD, Pfeile und Maus. Pause und Verlassen bleiben erreichbar.
+Auf Handy und Tablet kannst du beide Steuerknüppel gleichzeitig bedienen. Links läufst du vorwärts und rückwärts, rechts drehst du dich. Am PC steuerst du mit WASD, Pfeiltasten und Maus. Pause und Verlassen bleiben erreichbar.
 
 Das Hausmodell und der Grundriss sind eine eigene Interpretation der bereitgestellten Fotos, kein 3D-Scan. Für Materialien und Himmel verwendet das Spiel lokal gespeicherte Aufnahmen von [Poly Haven](https://polyhaven.com/license) und das freigegebene Hausfoto. Die bereitgestellten Audio- und Videoaufnahmen gehören ausschließlich zur Erwachsenen-Edition. Die freigegebenen Veranstaltungsmotive laden ausschließlich in der Erwachsenen-Edition. Eigene Darsteller und Quizinhalte folgen später.

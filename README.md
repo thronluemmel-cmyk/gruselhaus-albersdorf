@@ -2,8 +2,12 @@
 
 **[Spiel starten](https://gruselhaus-albersdorf.de/spiel.html)**
 
-Version 1.21.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.22.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
+- **Ein Stick für beide Editionen.** Mit einem Daumen kannst du laufen, drehen und Kurven gehen.
+- **Die Spielzeugwerkstatt im Keller.** Hinter der alten Nähmaschine sitzen 24 Kuscheltiere unter warmen Lampen. In der Kinder-Edition bleiben alle Tiere ruhig.
+- **Neue Details im Kinderzimmer.** Am Puppenhaus steht ein kleiner Zug. Wimpel und eine Uhr schmücken den Raum. Wer in der Erwachsenen-Edition am Schaukelstuhl vorbeikommt, sollte einen Blick zum Fenster werfen.
+- **Die Schreckfiguren** haben neue Gesichts- und Kostümdetails. Licht von der Seite macht die Augen, Risse im Porzellan und die Nähte am Teddy sichtbar.
 - In der Garage läuft die **Pre-Show 2026** für Erwachsene. „Pre-Show ansehen“ vergrößert das Bild, „Zurück zur Garage“ bringt dich wieder an deinen Platz. Kinder sehen in der Garage und an der Candybar ein ruhiges Standbild.
 - **Das Kinderzimmer** ist der dritte Raum. Hinter dem beleuchteten Puppenhaus sitzt ein Stoffhase im Schaukelstuhl. Über dem Spieltisch hängt ein Sternenmobile. In der Kinder-Edition bleibt die Einrichtung unbewegt.
 - Beide Editionen folgen dem **Rundgang 2026** durch Hexenküche, Spinnenhöhle, Kinderzimmer, Kuscheltier-Keller, Zirkus, Wohnzimmer, Badezimmer, Arztzimmer, kontaminierten Bereich, Maisfeld, Kirche und Friedhof.
@@ -57,6 +61,6 @@ Version 1.21.0 · First Person · Handy, Tablet und PC · GitHub Pages
 - Beide Editionen haben dieselben Räume und Wege. Das offizielle Logo bleibt eingebaut.
 - Die neue Startszene ist ebenfalls offline verfügbar. Updates werden bei Start, Rückkehr, erneuter Internetverbindung und jede Minute geprüft. **Update installieren** aktiviert einen bereitstehenden neuen Stand.
 
-Auf Handy und Tablet kannst du beide Steuerknüppel gleichzeitig bedienen. Links läufst du vorwärts und rückwärts, rechts drehst du dich. Am PC steuerst du mit WASD, Pfeiltasten und Maus. Pause und Verlassen bleiben erreichbar.
+Auf Handy und Tablet steuerst du mit einem Stick links unten. Schiebe ihn nach oben oder unten zum Laufen, nach links oder rechts zum Drehen und diagonal für Kurven. Wische auf der freien Bildfläche, um dich umzusehen. Am PC steuerst du mit WASD, Pfeiltasten und Maus. Pause und Verlassen bleiben erreichbar.
 
 Das Hausmodell und der Grundriss sind eine eigene Interpretation der bereitgestellten Fotos, kein 3D-Scan. Für Materialien und Himmel verwendet das Spiel lokal gespeicherte Aufnahmen von [Poly Haven](https://polyhaven.com/license) und das freigegebene Hausfoto. Die bereitgestellten Audio- und Videoaufnahmen gehören ausschließlich zur Erwachsenen-Edition. Die freigegebenen Veranstaltungsmotive laden ausschließlich in der Erwachsenen-Edition. Eigene Darsteller und Quizinhalte folgen später.

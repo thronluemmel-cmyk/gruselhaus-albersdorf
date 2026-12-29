@@ -2,10 +2,12 @@
 
 **[Spiel starten](https://gruselhaus-albersdorf.de/spiel.html)**
 
-Version 1.24.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.25.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
 - **Am PC** läufst du mit W und S. Zum Drehen hältst du A oder D gedrückt. Beides geht gleichzeitig.
-- **Im Zirkus** hängt jetzt ein Trapez über der Manege. Zwischen den Vorhängen und den Podesten stehen alte Koffer mit Jonglierkeulen. Auf dem Vorplatz findest du Imbiss und Toiletten gegenüber der Warteschlange. Am Imbiss hängen die Tagesangebote, am WC führen Stufen mit Handläufen zu den Türen.
+- Am offenen Imbissfenster sieht man dem Koch am Grill zu. In der Kinder-Edition und bei reduzierter Bewegung bleibt die Figur ruhig. Der WC-Wagen hat beleuchtete Eingänge, geriffelte Tritte und neue Türbeschläge.
+- Im Zirkus hängen Stoffbahnen und goldene Quasten über dem Zaubererpodest. Im verlassenen Wohnzimmer stehen ein alter Röhrenfernseher, ein gepolstertes Sofa und eine Teetasse zwischen vergilbten Erinnerungen.
+- Die drei Gänge vom Kinderzimmer über den Kuscheltierkeller und den Zirkus bis zum Wohnzimmer sind etwas heller.
 - **Ein Stick für beide Editionen.** Mit einem Daumen kannst du laufen, drehen und Kurven gehen.
 - **Die Spielzeugwerkstatt im Keller.** Hinter der alten Nähmaschine hängen 168 Kuscheltiere aus 14 Tierarten gemeinsam auf einer großen Wandfläche unter warmen Lampen. In der Kinder-Edition bleiben alle Tiere ruhig.
 - **Neue Details im Kinderzimmer.** Am Puppenhaus steht ein kleiner Zug. Wimpel und eine Uhr schmücken den Raum. Wer in der Erwachsenen-Edition am Schaukelstuhl vorbeikommt, sollte einen Blick zum Fenster werfen.

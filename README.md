@@ -2,8 +2,11 @@
 
 **[Spiel starten](https://gruselhaus-albersdorf.de/spiel.html)**
 
-Version 1.28.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.29.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
+- Die Speisekarte am Imbiss zeigt „Softdrinks“, „Grillwurst“ und „kein Alkohol“.
+- In der Erwachsenen-Edition rauscht der Röhrenfernseher im Wohnzimmer. Im Badezimmer greift eine Hexe in die Toilette und wirft mit dem Inhalt. In der Kirche schwingt der Kerzenleuchter und ein Schatten huscht hinter dem Altar entlang.
+- In der Kinder-Edition und bei reduzierter Bewegung bleiben die neuen Kulissen ruhig.
 - Im kontaminierten Bereich leuchtet die Versuchssäule. Im Maisfeld warten ein Erntewagen und Laternen.
 - In der Kirche gibt es bunte Glasfenster, auf dem Friedhof ein Eisentor im Mondlicht.
 - Ein roter Teppich führt zum beleuchteten Zielbogen und zur Candybar.

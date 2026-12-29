@@ -2,8 +2,11 @@
 
 **[Spiel starten](https://gruselhaus-albersdorf.de/spiel.html)**
 
-Version 1.26.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.28.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
+- Im kontaminierten Bereich leuchtet die Versuchssäule. Im Maisfeld warten ein Erntewagen und Laternen.
+- In der Kirche gibt es bunte Glasfenster, auf dem Friedhof ein Eisentor im Mondlicht.
+- Ein roter Teppich führt zum beleuchteten Zielbogen und zur Candybar.
 - Im Badezimmer fällt das Licht auf abgenutzte Fliesen, einen fleckigen Spiegel und einen gefalteten Duschvorhang.
 - Im Arztzimmer stehen eine gepolsterte Untersuchungsliege mit Gelenkleuchte, ein Instrumentenwagen und Vitrinen neben dem beleuchteten Röntgenbild.
 - Im Kinderzimmer gibt es eine offene Spielzeugkiste, einen Puppenwagen und ein Bilderbuch zu entdecken.

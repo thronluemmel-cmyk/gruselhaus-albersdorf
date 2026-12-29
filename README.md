@@ -2,8 +2,12 @@
 
 **[Spiel starten](https://gruselhaus-albersdorf.de/spiel.html)**
 
-Version 1.25.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.26.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
+- Im Badezimmer fällt das Licht auf abgenutzte Fliesen, einen fleckigen Spiegel und einen gefalteten Duschvorhang.
+- Im Arztzimmer stehen eine gepolsterte Untersuchungsliege mit Gelenkleuchte, ein Instrumentenwagen und Vitrinen neben dem beleuchteten Röntgenbild.
+- Im Kinderzimmer gibt es eine offene Spielzeugkiste, einen Puppenwagen und ein Bilderbuch zu entdecken.
+- Ab dem verlassenen Wohnzimmer sind die Gänge bis zum Friedhof dezent aufgehellt.
 - **Am PC** läufst du mit W und S. Zum Drehen hältst du A oder D gedrückt. Beides geht gleichzeitig.
 - Am offenen Imbissfenster sieht man dem Koch am Grill zu. In der Kinder-Edition und bei reduzierter Bewegung bleibt die Figur ruhig. Der WC-Wagen hat beleuchtete Eingänge, geriffelte Tritte und neue Türbeschläge.
 - Im Zirkus hängen Stoffbahnen und goldene Quasten über dem Zaubererpodest. Im verlassenen Wohnzimmer stehen ein alter Röhrenfernseher, ein gepolstertes Sofa und eine Teetasse zwischen vergilbten Erinnerungen.

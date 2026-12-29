@@ -2,12 +2,12 @@
 
 **[Spiel starten](https://gruselhaus-albersdorf.de/spiel.html)**
 
-Version 1.23.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.24.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
 - **Am PC** läufst du mit W und S. Zum Drehen hältst du A oder D gedrückt. Beides geht gleichzeitig.
-- **Im Zirkus** leuchtet ein Lichterkranz über der Manege. Auf dem Vorplatz findest du Imbiss und Toiletten gegenüber der Warteschlange.
+- **Im Zirkus** hängt jetzt ein Trapez über der Manege. Zwischen den Vorhängen und den Podesten stehen alte Koffer mit Jonglierkeulen. Auf dem Vorplatz findest du Imbiss und Toiletten gegenüber der Warteschlange. Am Imbiss hängen die Tagesangebote, am WC führen Stufen mit Handläufen zu den Türen.
 - **Ein Stick für beide Editionen.** Mit einem Daumen kannst du laufen, drehen und Kurven gehen.
-- **Die Spielzeugwerkstatt im Keller.** Hinter der alten Nähmaschine sitzen 120 Kuscheltiere unter warmen Lampen. In der Kinder-Edition bleiben alle Tiere ruhig.
+- **Die Spielzeugwerkstatt im Keller.** Hinter der alten Nähmaschine hängen 168 Kuscheltiere aus 14 Tierarten gemeinsam auf einer großen Wandfläche unter warmen Lampen. In der Kinder-Edition bleiben alle Tiere ruhig.
 - **Neue Details im Kinderzimmer.** Am Puppenhaus steht ein kleiner Zug. Wimpel und eine Uhr schmücken den Raum. Wer in der Erwachsenen-Edition am Schaukelstuhl vorbeikommt, sollte einen Blick zum Fenster werfen.
 - **Die Schreckfiguren** haben neue Gesichts- und Kostümdetails. Licht von der Seite macht die Augen, Risse im Porzellan und die Nähte am Teddy sichtbar.
 - In der Garage läuft die **Pre-Show 2026** für Erwachsene. „Pre-Show ansehen“ vergrößert das Bild, „Zurück zur Garage“ bringt dich wieder an deinen Platz. Kinder sehen in der Garage und an der Candybar ein ruhiges Standbild.

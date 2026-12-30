@@ -2,8 +2,9 @@
 
 **[Spiel starten](https://gruselhaus-albersdorf.de/spiel.html)**
 
-Version 1.29.0 · First Person · Handy, Tablet und PC · GitHub Pages
+Version 1.30.0 · First Person · Handy, Tablet und PC · GitHub Pages
 
+- Der Kinder-Rundgang ist etwas heller. Auf dem Vorplatz und in den Räumen bleiben die Laufwege frei von Erschreckern. In der Erwachsenen-Edition bleiben Beleuchtung, Figuren und Raumwahl unverändert.
 - Die Speisekarte am Imbiss zeigt „Softdrinks“, „Grillwurst“ und „kein Alkohol“.
 - In der Erwachsenen-Edition rauscht der Röhrenfernseher im Wohnzimmer. Im Badezimmer greift eine Hexe in die Toilette und wirft mit dem Inhalt. In der Kirche schwingt der Kerzenleuchter und ein Schatten huscht hinter dem Altar entlang.
 - In der Kinder-Edition und bei reduzierter Bewegung bleiben die neuen Kulissen ruhig.
